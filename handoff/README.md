@@ -32,7 +32,8 @@ The chronological record of every session and every human decision is in `../lab
 - [x] Schemas `gis604_bronze/silver/gold` + Volume `gis604_bronze.raw` created; CSV uploaded (385,092,962 bytes, row counts per city verified in Databricks SQL)
 - [x] GitHub repo public at github.com/DawsonConlon/gis_604
 - [x] Databricks Git folder linked at `/Workspace/Users/conlondawson@gmail.com/gis_604`
-- [ ] Analysis build: **not started. Dawson wants to regroup and plan next steps after setup.**
+- [x] Setup complete (session 1 ended 2026-12-07)
+- [ ] Analysis build: **not started.** The next step is proposed but not yet approved (see below)
 
 ## How to work on this project
 - **Ask before big moves.** Dawson approves the plan step by step; setup first, then regroup.
@@ -41,6 +42,12 @@ The chronological record of every session and every human decision is in `../lab
   and add or extend that day's `lab_notebook/YYYY-MM-DD.md` entry, including Dawson's decisions in his words.
 - The raw CSV is never committed to git (see `.gitignore`).
 
-## Next steps (after setup)
-Regroup with Dawson, then follow the build order in `analysis_plan.md`:
-repo skeleton + tested cleaning code, then notebooks 00-01, then the call-type classifier agent (Dawson reviews its output).
+## Next steps (start of session 2)
+1. Check that Dawson found the CSV in the UI (Catalog > workspace > gis604_bronze > Volumes > raw). It is a file, not a table yet.
+2. Get approval for the proposed step, then build in this order, checking with Dawson after each part:
+   - `src/gis604/cleaning.py` + `tests/` (pytest, 50K-row local sample)
+   - `notebooks/00_setup_ingest.py`: CSV to `workspace.gis604_bronze.calls`
+   - `notebooks/01_silver_clean.py`: rules + H3 to `workspace.gis604_silver.calls`, then verify row counts
+3. Then the call-type classifier agent (agent 0), whose output Dawson reviews.
+4. Before any Databricks write: run the ownership check in `environment.md`, and always pass `-p gis604`.
+5. On the first notebook push, work out how to pull the Git folder from the CLI.
