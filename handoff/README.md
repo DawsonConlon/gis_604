@@ -28,8 +28,8 @@ The chronological record of every session and every human decision is in `../lab
 - [x] Analysis plan approved (CSV only; enrichment deferred)
 - [x] Databricks CLI v1.30.0 installed (Homebrew)
 - [x] Python 3.12 venv at `.venv/` with pandas, geopandas, h3, esda, libpysal, pymannkendall, pytest
-- [ ] Dawson's OWN Databricks Free Edition workspace + `databricks auth login -p gis604` (first URL was a shared workspace, so it is not used)
-- [ ] Schemas + Volume created, CSV uploaded
+- [x] Dawson's own Databricks Free Edition workspace (`dbc-d3b49060-b482`), CLI profile `gis604`, admin verified
+- [x] Schemas `gis604_bronze/silver/gold` + Volume `gis604_bronze.raw` created; CSV uploaded (385,092,962 bytes, row counts per city verified in Databricks SQL)
 - [x] GitHub repo public at github.com/DawsonConlon/gis_604
 - [ ] Databricks Git folder linked (Dawson, in UI, in the NEW workspace)
 - [ ] Analysis build: **not started. Dawson wants to regroup and plan next steps after setup.**

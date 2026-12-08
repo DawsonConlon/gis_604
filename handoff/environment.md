@@ -11,7 +11,10 @@
 - GitHub CLI `gh`: signed in as `DawsonConlon`.
 
 ## Databricks (Free Edition)
-- Workspace URL: _TBD (Dawson creating his OWN Free Edition workspace)_
+- Workspace URL: `https://dbc-d3b49060-b482.cloud.databricks.com` (workspace id 7474650583633835). **Dawson is admin.**
+- CLI profile `gis604` points here. The old shared workspace is profile `shared_group_project` (don't use it for this project).
+- SQL warehouse id: `af8d9ea875bda086` (Free Edition serverless starter warehouse)
+- Pre-existing schema `workspace.data604` belongs to Dawson but is not part of this project, so don't touch it.
 - **WRONG WORKSPACE, DO NOT USE:** `dbc-0dc390fd-1cc0.cloud.databricks.com` is a shared workspace owned by someone else,
   for a separate group project. Dawson is only a member there. Nothing was created in it.
 - **Safety check before any write (mandatory):** `databricks current-user me -p gis604` must show the `admins` group,
