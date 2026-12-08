@@ -1,0 +1,34 @@
+# Environment
+
+## Local (Dawson's Mac)
+- Repo: `/Users/dawsonconlon/coding/claude_code/gis_604`
+  - Note: the parent folder `claude_code/` is itself a git repo (another project). `gis_604` is its own
+    separate git repo nested inside, the same as the sibling project folders.
+- Python: **3.12** (Homebrew `python@3.12`). The system Python 3.9.6 is too old, so don't use it.
+  - Project venv: `.venv/`. Run things with `.venv/bin/python` / `.venv/bin/pytest`.
+  - Installed: pandas, pyarrow, geopandas, shapely, h3, esda, libpysal, pymannkendall, pytest.
+- Databricks CLI: **v1.30.0** via Homebrew (`databricks/tap/databricks`; only that formula was marked trusted).
+- GitHub CLI `gh`: signed in as `DawsonConlon`.
+
+## Databricks (Free Edition)
+- Workspace URL: `https://dbc-0dc390fd-1cc0.cloud.databricks.com` (workspace id / `o=` 7474647861383982)
+- CLI auth: `databricks auth login --host <url>` (browser OAuth). Credentials are in `~/.databrickscfg`, never in the repo.
+- Compute: serverless only (Free Edition).
+- Unity Catalog layout:
+  - Catalog: `workspace` (Free Edition default)
+  - Schemas: `gis604_bronze`, `gis604_silver`, `gis604_gold`
+  - Volume: `workspace.gis604_bronze.raw` holds the raw CSV
+- Code sync: GitHub repo, then a Databricks **Git folder** (Dawson links it in the UI).
+
+## How Claude runs things in Databricks (approved workflow)
+1. Write a notebook locally (`notebooks/*.py`, Databricks source format), commit, push.
+2. `databricks repos update <repo-id> --branch main` pulls it into the Git folder.
+3. `databricks jobs submit` runs the notebook on serverless compute.
+4. Check outputs with the SQL Statement Execution API (`databricks api post /api/2.0/sql/statements`).
+5. Dawson opens the notebook in the Databricks UI to view maps and tables.
+Every CLI command is shown to and approved by Dawson.
+
+## Agents (later phase)
+- Claude Agent SDK (Python), run locally from `.venv`.
+- Auth: `ant auth login` or `ANTHROPIC_API_KEY` (not set up yet).
+- Read-only access to `gis604_gold` through the SQL warehouse.

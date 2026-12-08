@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Data never goes in git (lives in Databricks Volume / ~/Downloads)
+*.csv
+!reference/*.csv
+data/
+
+# Secrets / local config
+.env
+.databrickscfg
+.databricks/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
