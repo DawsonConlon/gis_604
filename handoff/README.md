@@ -31,7 +31,7 @@ The chronological record of every session and every human decision is in `../lab
 - [x] Dawson's own Databricks Free Edition workspace (`dbc-d3b49060-b482`), CLI profile `gis604`, admin verified
 - [x] Schemas `gis604_bronze/silver/gold` + Volume `gis604_bronze.raw` created; CSV uploaded (385,092,962 bytes, row counts per city verified in Databricks SQL)
 - [x] GitHub repo public at github.com/DawsonConlon/gis_604
-- [ ] Databricks Git folder linked (Dawson, in UI, in the NEW workspace)
+- [x] Databricks Git folder linked at `/Workspace/Users/conlondawson@gmail.com/gis_604`
 - [ ] Analysis build: **not started. Dawson wants to regroup and plan next steps after setup.**
 
 ## How to work on this project

@@ -27,7 +27,9 @@
   - Catalog: `workspace` (Free Edition default)
   - Schemas: `gis604_bronze`, `gis604_silver`, `gis604_gold`
   - Volume: `workspace.gis604_bronze.raw` holds the raw CSV
-- Code sync: GitHub repo, then a Databricks **Git folder** (Dawson links it in the UI).
+- Code sync: GitHub repo, then Databricks **Git folder** at `/Workspace/Users/conlondawson@gmail.com/gis_604`
+  (object id 1598373894139949, `is_git_folder: true`). It does NOT appear in `databricks repos list`;
+  find it with `databricks workspace get-status <path>`. Test how to pull from the CLI on the first notebook push.
 
 ## How Claude runs things in Databricks (approved workflow)
 1. Write a notebook locally (`notebooks/*.py`, Databricks source format), commit, push.
