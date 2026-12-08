@@ -28,9 +28,10 @@ The chronological record of every session and every human decision is in `../lab
 - [x] Analysis plan approved (CSV only; enrichment deferred)
 - [x] Databricks CLI v1.30.0 installed (Homebrew)
 - [x] Python 3.12 venv at `.venv/` with pandas, geopandas, h3, esda, libpysal, pymannkendall, pytest
-- [ ] Databricks Free Edition workspace created + `databricks auth login` (Dawson)
+- [ ] Dawson's OWN Databricks Free Edition workspace + `databricks auth login -p gis604` (first URL was a shared workspace, so it is not used)
 - [ ] Schemas + Volume created, CSV uploaded
-- [ ] GitHub repo created + pushed; Databricks Git folder linked (Dawson, in UI)
+- [x] GitHub repo public at github.com/DawsonConlon/gis_604
+- [ ] Databricks Git folder linked (Dawson, in UI, in the NEW workspace)
 - [ ] Analysis build: **not started. Dawson wants to regroup and plan next steps after setup.**
 
 ## How to work on this project

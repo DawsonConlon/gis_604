@@ -11,7 +11,13 @@
 - GitHub CLI `gh`: signed in as `DawsonConlon`.
 
 ## Databricks (Free Edition)
-- Workspace URL: `https://dbc-0dc390fd-1cc0.cloud.databricks.com` (workspace id / `o=` 7474647861383982)
+- Workspace URL: _TBD (Dawson creating his OWN Free Edition workspace)_
+- **WRONG WORKSPACE, DO NOT USE:** `dbc-0dc390fd-1cc0.cloud.databricks.com` is a shared workspace owned by someone else,
+  for a separate group project. Dawson is only a member there. Nothing was created in it.
+- **Safety check before any write (mandatory):** `databricks current-user me -p gis604` must show the `admins` group,
+  and `databricks catalogs get workspace -p gis604` must show the owner as this workspace's admins group,
+  with the host matching the URL above. If either check fails, stop and ask Dawson.
+- Always pass `-p gis604` explicitly; never rely on the CLI default profile.
 - CLI auth: `databricks auth login --host <url>` (browser OAuth). Credentials are in `~/.databrickscfg`, never in the repo.
 - Compute: serverless only (Free Edition).
 - Unity Catalog layout:

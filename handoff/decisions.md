@@ -17,3 +17,5 @@ Each line is decided. Reopen one only if Dawson asks. Full context and wording a
 | D11 | 2026-12-07 | Code sync: **GitHub repo + Databricks Git folder** | Standard workflow, keeps history |
 | D12 | 2026-12-07 | Keep a `handoff/` folder (for other AIs) and a `lab_notebook/` (chronological log of work and human decisions) | Dawson's request |
 | D13 | 2026-12-07 | Session 1 scope stops at setup, then regroup before building analyses | Dawson's request |
+| D14 | 2026-12-07 | Use **Dawson's own** Free Edition workspace, never the shared group-project one; run the ownership check before any write | The first URL was a shared workspace for a separate project |
+| D15 | 2026-12-07 | GitHub repo is **public**: github.com/DawsonConlon/gis_604 | Dawson's choice |
